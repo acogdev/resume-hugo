@@ -1,0 +1,107 @@
+{{ define "main" }}
+{{ $resume := hugo.Data.resume }}
+<nav id="sideNav" class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <a class="navbar-brand js-scroll-trigger" href="#page-top">
+        <span class="d-block d-lg-none">{{ $resume.firstName }} {{ $resume.lastName }}</span>
+        <span class="d-none d-lg-block">
+            <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="{{ $resume.profileImage | relURL }}" alt="{{ $resume.firstName }} {{ $resume.lastName }}">
+        </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navbarResponsive" class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+            {{ range $resume.sections }}
+            <li class="nav-item">
+                <a class="nav-link js-scroll-trigger" href="#{{ .id }}">{{ .label }}</a>
+            </li>
+            {{ end }}
+        </ul>
+    </div>
+</nav>
+
+<div class="container-fluid p-0">
+    <section id="about" class="resume-section">
+        <div class="resume-section-content">
+            <h1 class="mb-0">{{ $resume.firstName }} <span class="text-primary">{{ $resume.lastName }}</span></h1>
+            <div class="subheading mb-5">
+                {{ $resume.location }} · {{ $resume.phone }} ·
+                <a href="mailto:{{ $resume.email }}">{{ $resume.email }}</a>
+            </div>
+            <p class="lead mb-5">{{ $resume.summary }}</p>
+            <div class="social-icons">
+                {{ range $resume.social }}
+                <a class="social-icon" href="{{ .url }}" aria-label="{{ .label }}">
+                    <i class="{{ .icon }}" aria-hidden="true"></i>
+                </a>
+                {{ end }}
+            </div>
+        </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section id="experience" class="resume-section">
+        <div class="resume-section-content">
+            <h2 class="mb-5">Experience</h2>
+            {{ range $resume.experience }}
+            <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                <div class="flex-grow-1">
+                    <h3 class="mb-0">{{ .role }}</h3>
+                    <div class="subheading mb-3">{{ .company }}</div>
+                    {{ with .summary }}<p>{{ . }}</p>{{ end }}
+                    {{ with .highlights }}
+                    <ul>
+                        {{ range . }}<li>{{ . }}</li>{{ end }}
+                    </ul>
+                    {{ end }}
+                </div>
+                <div class="flex-shrink-0"><span class="text-primary">{{ .date }}</span></div>
+            </div>
+            {{ end }}
+        </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section id="skills" class="resume-section">
+        <div class="resume-section-content">
+            <h2 class="mb-5">Skills</h2>
+            <div class="subheading mb-3">Programming Languages &amp; Tools</div>
+            <ul class="list-inline">
+                {{ range $resume.skills }}<li class="list-inline-item">{{ . }}</li>{{ end }}
+            </ul>
+        </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section id="education" class="resume-section">
+        <div class="resume-section-content">
+            <h2 class="mb-5">Education</h2>
+            {{ range $resume.education }}
+            <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                <div class="flex-grow-1">
+                    <h3 class="mb-0">{{ .institution }}</h3>
+                    <div class="subheading mb-3">{{ .degree }}</div>
+                    {{ with .program }}<div>{{ . }}</div>{{ end }}
+                </div>
+                <div class="flex-shrink-0"><span class="text-primary">{{ .date }}</span></div>
+            </div>
+            {{ end }}
+        </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section id="interests" class="resume-section">
+        <div class="resume-section-content">
+            <h2 class="mb-5">Interests</h2>
+            <p>{{ $resume.interests.introduction }} <a href="{{ $resume.interests.linkURL }}">{{ $resume.interests.linkText }}</a>.</p>
+        </div>
+    </section>
+
+    <hr class="m-0">
+</div>
+{{ end }}

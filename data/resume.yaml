@@ -1,0 +1,95 @@
+firstName: Jake
+lastName: Peterson
+location: "Spanish Fork, UT 84660"
+phone: "(801) 319-6568"
+email: cqjake@gmail.com
+description: "Resume for Jake Peterson"
+profileImage: "assets/img/profile.jpg"
+
+social:
+  - label: LinkedIn
+    url: "https://www.linkedin.com/in/acogdev/"
+    icon: "fab fa-linkedin-in"
+  - label: GitHub
+    url: "https://github.com/acogdev"
+    icon: "fab fa-github"
+
+sections:
+  - id: about
+    label: About
+  - id: experience
+    label: Experience
+  - id: skills
+    label: Skills
+  - id: education
+    label: Education
+  - id: interests
+    label: Interests
+
+summary: "Results-driven software engineer with a passion for continuous learning and technology mastery. Proven expertise in Python development, distributed systems architecture, and cloud infrastructure deployment. Recognized for tackling complex technical challenges, delivering comprehensive documentation, and collaborating effectively to build robust, scalable solutions. Foster positive team dynamics through calm, clear communication and strategic stress management during high-pressure projects, cultivating trust and psychological safety that drives exceptional team performance."
+
+experience:
+  - role: Principal Software Engineer
+    company: RLDatix
+    date: "August 2025 - Present"
+    highlights:
+      - "Driving modernization of a legacy system to a contemporary web architecture while maintaining continuity across critical workflows."
+      - "Architecting a RAG pipeline using AI agents to intelligently extract and surface data from unstructured PDF documents."
+      - "Researching and evaluating AI tools and services suited for regulated environments, shaping adoption strategy for the team."
+      - "Building an AI foundation — patterns, tooling, and best practices — that enables multiple teams to confidently build on top of AI capabilities."
+  - role: Software Engineer Technical Lead
+    company: Mulligan Funding
+    date: "March 2022 - May 2025"
+    summary: "Primary responsibilities include leading a team of software developers while maintaining hands-on development work building backend services that support core company functionality. Major accomplishments include:"
+    highlights:
+      - "Designed and implemented scalable event-driven micro services using Python and FastAPI, ensuring the system can handle high-throughput while maintaining fault tolerance."
+      - "Led a high performance team by building a positive work environment where members enjoyed working together while also fostering trust and optimism."
+      - "Developed robust testing practices and quality standards across multiple micro services, increasing system reliability and maintainability."
+  - role: Senior Software Engineer
+    company: Neovest at JP Morgan
+    date: "May 2016 - March 2022"
+    highlights:
+      - "Enhanced an Excel Plugin to release-ready status."
+      - "Pioneered the use of OAuth2 in the company by building an OAuth provider for the core company product to authenticate with."
+      - "Improved security and added advanced features to the company's primary Java desktop application."
+      - "Created highly reliable microservices that streamed data from 3rd parties to end users."
+      - "Leveraged Kafka to outperform the existing event streaming by 10x in order to onboard more clients and increase the speed at which data was delivered to clients."
+      - "Refactored services to handle data from multiple sources and optimized bandwidth to handle thousands of messages per second."
+  - role: Software Engineer
+    company: Micro Focus
+    date: "June 2015 - May 2016"
+    summary: "Migrated and enhanced a Java Swing application to JavaFX, modernizing a critical tool used for license verification."
+  - role: Software Engineer
+    company: SCCE Development
+    date: "March 2011 - May 2016"
+    highlights:
+      - "Developed and maintained core software products written in Java used by millions, focusing on media conversion with intuitive UIs."
+      - "Contributed to all application tiers (UI, business logic, and data layers) using Test-Driven Design."
+      - "Migrated integration and source control systems from physical hardware to virtual machines, boosting company computing capacity."
+
+skills:
+  - Python
+  - Docker
+  - Kubernetes
+  - Java
+  - Git
+  - Kafka
+  - Redis
+  - Linux
+  - Cosmos DB
+  - PostgreSQL
+  - SQLite
+
+education:
+  - institution: Utah Valley University
+    degree: Bachelors of Science
+    program: Information Systems
+    date: "Estimated May 2028"
+  - institution: Utah Valley University
+    degree: Associate of Science
+    date: "May 2010"
+
+interests:
+  introduction: "When I'm not working on software development, I enjoy 3D printing and fountain pens. Check out some of my 3d models on"
+  linkText: Maker World
+  linkURL: "https://makerworld.com/en/@acogdev"

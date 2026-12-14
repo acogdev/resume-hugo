@@ -1,0 +1,22 @@
+{
+  "name": "Hugo Resume",
+  "image": "mcr.microsoft.com/devcontainers/base:jammy",
+  "features": {
+    "ghcr.io/devcontainers/features/go:1": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/hugo:1": {
+      "extended": true,
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/copilot-cli:1": {}
+  },
+  "forwardPorts": [1313],
+  "portsAttributes": {
+    "1313": {
+      "label": "Hugo development server",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "hugo version"
+}

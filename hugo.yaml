@@ -1,0 +1,6 @@
+baseURL: "/"
+locale: "en-US"
+title: "Jake Peterson"
+disableKinds:
+  - taxonomy
+  - term
